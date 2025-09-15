@@ -22,7 +22,6 @@
   <li>YOLOv8m (Ultralytics)</li>
   <li>OpenCV</li>
   <li>EasyOCR / Tesseract OCR</li>
-  <li>PyTorch</li>
 </ul>
 
 <h3>📌 Applications</h3>
