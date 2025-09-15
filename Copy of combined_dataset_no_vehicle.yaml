@@ -1,0 +1,7 @@
+
+train: /content/all_dataset/combined_dataset_no_vehicle/images/train
+val: /content/all_dataset/combined_dataset_no_vehicle/images/val
+test: /content/all_dataset/combined_dataset_no_vehicle/images/test
+
+nc: 3
+names: ['with_helmet', 'without_helmet', 'number_plate']
